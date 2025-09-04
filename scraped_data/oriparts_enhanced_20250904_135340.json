@@ -1,0 +1,236 @@
+{
+  "url": "https://oriparts.com/",
+  "timestamp": "2025-09-04T13:53:40.109332",
+  "website": "oriparts.com",
+  "summary": {
+    "total_images": 25,
+    "total_links": 25,
+    "total_car_brands": 25,
+    "markdown_length": 2507
+  },
+  "raw_data": {
+    "markdown": "# INDIA\n\n[![](https://i.oriparts.com/auto_brand/0/00/00/00/00/76.png)\\\\\n\\\\\nASHOK LEYLAND](https://oriparts.com/76) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/61.png)\\\\\n\\\\\nAUDI](https://oriparts.com/61) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/18.png)\\\\\n\\\\\nBMW](https://oriparts.com/18) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/51.png)\\\\\n\\\\\nCHEVROLET](https://oriparts.com/51) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/55.jpg)\\\\\n\\\\\nDATSUN](https://oriparts.com/55) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/41.jpg)\\\\\n\\\\\nFIAT](https://oriparts.com/41) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/42.png)\\\\\n\\\\\nFORD](https://oriparts.com/42) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/48.png)\\\\\n\\\\\nHONDA](https://oriparts.com/48) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/08.png)\\\\\n\\\\\nHYUNDAI](https://oriparts.com/8) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/34.png)\\\\\n\\\\\nISUZU](https://oriparts.com/34) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/67.png)\\\\\n\\\\\nJEEP](https://oriparts.com/67) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/74.png)\\\\\n\\\\\nKIA](https://oriparts.com/74) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/63.png)\\\\\n\\\\\nLEXUS](https://oriparts.com/63) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/04.png)\\\\\n\\\\\nMAHINDRA](https://oriparts.com/4) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/07.png)\\\\\n\\\\\nMARUTI SUZUKI](https://oriparts.com/7) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/62.jpg)\\\\\n\\\\\nMERCEDES-BENZ](https://oriparts.com/62) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/36.png)\\\\\n\\\\\nNISSAN](https://oriparts.com/36) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/35.png)\\\\\n\\\\\nRENAULT](https://oriparts.com/35) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/59.jpg)\\\\\n\\\\\nSKODA](https://oriparts.com/59) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/03.png)\\\\\n\\\\\nTATA](https://oriparts.com/3) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/68.jpg)\\\\\n\\\\\nTATA COMMERCIAL](https://oriparts.com/68) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/05.png)\\\\\n\\\\\nTOYOTA](https://oriparts.com/5) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/37.png)\\\\\n\\\\\nVOLVO](https://oriparts.com/37) [![](https://i.oriparts.com/auto_brand/0/00/00/00/00/39.jpg)\\\\\n\\\\\nVW](https://oriparts.com/39)\n\n# ALL\n\n[![](https://i.oriparts.com/auto_brand/0/00/00/00/00/47.png)\\\\\n\\\\\nHONDA (ALL+VIN)](https://oriparts.com/47)",
+    "html": null,
+    "metadata": {
+      "title": "oriparts.com",
+      "url": "https://oriparts.com/",
+      "favicon": "https://oriparts.com/favicon-32x32.png?v=alJq7vmN36",
+      "source_url": "https://oriparts.com/",
+      "status_code": 200,
+      "scrape_id": "1b2c9434-4105-495a-8541-0ee5e3562681",
+      "content_type": "text/html; charset=UTF-8",
+      "proxy_used": "basic",
+      "cache_state": "hit",
+      "cached_at": "2025-09-04T08:22:46.618Z",
+      "credits_used": 1
+    }
+  },
+  "extracted_data": {
+    "images": [
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/76.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/61.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/18.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/51.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/55.jpg",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/41.jpg",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/42.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/48.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/08.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/34.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/67.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/74.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/63.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/04.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/07.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/62.jpg",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/36.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/35.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/59.jpg",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/03.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/68.jpg",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/05.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/37.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/39.jpg",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/47.png"
+    ],
+    "links": [
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/76.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/61.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/18.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/51.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/55.jpg",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/41.jpg",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/42.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/48.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/08.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/34.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/67.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/74.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/63.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/04.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/07.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/62.jpg",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/36.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/35.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/59.jpg",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/03.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/68.jpg",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/05.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/37.png",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/39.jpg",
+      "https://i.oriparts.com/auto_brand/0/00/00/00/00/47.png"
+    ],
+    "car_brands": [
+      {
+        "name": "ASHOK LEYLAND",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/76.png",
+        "brand_url": "https://oriparts.com/76",
+        "logo_filename": "76.png"
+      },
+      {
+        "name": "AUDI",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/61.png",
+        "brand_url": "https://oriparts.com/61",
+        "logo_filename": "61.png"
+      },
+      {
+        "name": "BMW",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/18.png",
+        "brand_url": "https://oriparts.com/18",
+        "logo_filename": "18.png"
+      },
+      {
+        "name": "CHEVROLET",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/51.png",
+        "brand_url": "https://oriparts.com/51",
+        "logo_filename": "51.png"
+      },
+      {
+        "name": "DATSUN",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/55.jpg",
+        "brand_url": "https://oriparts.com/55",
+        "logo_filename": "55.jpg"
+      },
+      {
+        "name": "FIAT",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/41.jpg",
+        "brand_url": "https://oriparts.com/41",
+        "logo_filename": "41.jpg"
+      },
+      {
+        "name": "FORD",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/42.png",
+        "brand_url": "https://oriparts.com/42",
+        "logo_filename": "42.png"
+      },
+      {
+        "name": "HONDA",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/48.png",
+        "brand_url": "https://oriparts.com/48",
+        "logo_filename": "48.png"
+      },
+      {
+        "name": "HYUNDAI",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/08.png",
+        "brand_url": "https://oriparts.com/8",
+        "logo_filename": "08.png"
+      },
+      {
+        "name": "ISUZU",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/34.png",
+        "brand_url": "https://oriparts.com/34",
+        "logo_filename": "34.png"
+      },
+      {
+        "name": "JEEP",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/67.png",
+        "brand_url": "https://oriparts.com/67",
+        "logo_filename": "67.png"
+      },
+      {
+        "name": "KIA",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/74.png",
+        "brand_url": "https://oriparts.com/74",
+        "logo_filename": "74.png"
+      },
+      {
+        "name": "LEXUS",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/63.png",
+        "brand_url": "https://oriparts.com/63",
+        "logo_filename": "63.png"
+      },
+      {
+        "name": "MAHINDRA",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/04.png",
+        "brand_url": "https://oriparts.com/4",
+        "logo_filename": "04.png"
+      },
+      {
+        "name": "MARUTI SUZUKI",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/07.png",
+        "brand_url": "https://oriparts.com/7",
+        "logo_filename": "07.png"
+      },
+      {
+        "name": "MERCEDES-BENZ",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/62.jpg",
+        "brand_url": "https://oriparts.com/62",
+        "logo_filename": "62.jpg"
+      },
+      {
+        "name": "NISSAN",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/36.png",
+        "brand_url": "https://oriparts.com/36",
+        "logo_filename": "36.png"
+      },
+      {
+        "name": "RENAULT",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/35.png",
+        "brand_url": "https://oriparts.com/35",
+        "logo_filename": "35.png"
+      },
+      {
+        "name": "SKODA",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/59.jpg",
+        "brand_url": "https://oriparts.com/59",
+        "logo_filename": "59.jpg"
+      },
+      {
+        "name": "TATA",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/03.png",
+        "brand_url": "https://oriparts.com/3",
+        "logo_filename": "03.png"
+      },
+      {
+        "name": "TATA COMMERCIAL",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/68.jpg",
+        "brand_url": "https://oriparts.com/68",
+        "logo_filename": "68.jpg"
+      },
+      {
+        "name": "TOYOTA",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/05.png",
+        "brand_url": "https://oriparts.com/5",
+        "logo_filename": "05.png"
+      },
+      {
+        "name": "VOLVO",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/37.png",
+        "brand_url": "https://oriparts.com/37",
+        "logo_filename": "37.png"
+      },
+      {
+        "name": "VW",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/39.jpg",
+        "brand_url": "https://oriparts.com/39",
+        "logo_filename": "39.jpg"
+      },
+      {
+        "name": "HONDA (ALL+VIN)",
+        "logo_url": "https://i.oriparts.com/auto_brand/0/00/00/00/00/47.png",
+        "brand_url": "https://oriparts.com/47",
+        "logo_filename": "47.png"
+      }
+    ]
+  }
+}
